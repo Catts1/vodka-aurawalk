@@ -626,8 +626,8 @@ struct Bindings {
     /// LT/RT holds and their top-row decrease/increase keys. Zero means unavailable.
     light_triggers: [u8; 2],
     trigger_trim: [[u8; 2]; 2],
-    /// Held on foot to push the left stick only part way, so the title walks
-    /// instead of jogging (`Walk`; default none). Zero means unbound.
+    /// Held on foot to push the left stick only part way, so the character
+    /// strolls instead of walking briskly (`Walk`; default none). Zero means unbound.
     walk: u8,
     /// How far the left stick goes while `walk` is held (`WalkScale`, 0.1..=1.0, default 0.3).
     walk_scale: f32,
